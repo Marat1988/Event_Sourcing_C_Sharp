@@ -1,0 +1,2 @@
+# Event_Sourcing_C_Sharp
+Демонстрационный пример
