@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1115F30E-4299-4B17-8B50-70B40C111F81}|Catalog.API\\Catalog.API.csproj|c:\\users\\hp\\documents\\_github_c#\\event_sourcing_c_sharp\\eventsourcing\\catalog.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1115F30E-4299-4B17-8B50-70B40C111F81}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1115F30E-4299-4B17-8B50-70B40C111F81}|Catalog.API\\Catalog.API.csproj|c:\\users\\hp\\documents\\_github_c#\\event_sourcing_c_sharp\\eventsourcing\\catalog.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1115F30E-4299-4B17-8B50-70B40C111F81}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F534FBC-4D14-4560-85FD-97B41BF70AED}|Infrastructure\\Infrastructure.csproj|c:\\users\\hp\\documents\\_github_c#\\event_sourcing_c_sharp\\eventsourcing\\infrastructure\\migrations\\20260511203406_init-mig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F534FBC-4D14-4560-85FD-97B41BF70AED}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20260511203406_init-mig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1115F30E-4299-4B17-8B50-70B40C111F81}|Catalog.API\\Catalog.API.csproj|c:\\users\\hp\\documents\\_github_c#\\event_sourcing_c_sharp\\eventsourcing\\catalog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1115F30E-4299-4B17-8B50-70B40C111F81}|Catalog.API\\Catalog.API.csproj|solutionrelative:catalog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F534FBC-4D14-4560-85FD-97B41BF70AED}|Infrastructure\\Infrastructure.csproj|c:\\users\\hp\\documents\\_github_c#\\event_sourcing_c_sharp\\eventsourcing\\infrastructure\\persistance\\aggregaterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F534FBC-4D14-4560-85FD-97B41BF70AED}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\aggregaterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F534FBC-4D14-4560-85FD-97B41BF70AED}|Infrastructure\\Infrastructure.csproj|c:\\users\\hp\\documents\\_github_c#\\event_sourcing_c_sharp\\eventsourcing\\infrastructure\\persistance\\catalogitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F534FBC-4D14-4560-85FD-97B41BF70AED}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\catalogitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F534FBC-4D14-4560-85FD-97B41BF70AED}|Infrastructure\\Infrastructure.csproj|c:\\users\\hp\\documents\\_github_c#\\event_sourcing_c_sharp\\eventsourcing\\infrastructure\\persistance\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F534FBC-4D14-4560-85FD-97B41BF70AED}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Catalog.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Catalog.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Catalog.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Catalog.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-11T20:37:24.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Catalog.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Catalog.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Catalog.API\\appsettings.json",
+              "RelativeToolTip": "Catalog.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-11T20:37:20.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260511203406_init-mig.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Infrastructure\\Migrations\\20260511203406_init-mig.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20260511203406_init-mig.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Infrastructure\\Migrations\\20260511203406_init-mig.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20260511203406_init-mig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T20:34:07.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Catalog.API\\Program.cs",
+              "RelativeDocumentMoniker": "Catalog.API\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Catalog.API\\Program.cs",
+              "RelativeToolTip": "Catalog.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T20:27:38.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AggregateRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Infrastructure\\Persistance\\AggregateRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\AggregateRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Infrastructure\\Persistance\\AggregateRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\AggregateRepository.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAqwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:42:56.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CatalogItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Infrastructure\\Persistance\\CatalogItemRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\CatalogItemRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Infrastructure\\Persistance\\CatalogItemRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\CatalogItemRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:39:31.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Infrastructure\\Persistance\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\_GitHub_C#\\Event_Sourcing_C_Sharp\\EventSourcing\\Infrastructure\\Persistance\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABoAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:36:07.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
